@@ -1,4 +1,4 @@
-# 小米手機門禁卡功能（Mi Wallet / 刷機環境）完整部署專案報告 (主要針對POCO F3)
+# 小米手機門禁卡功能（Mi Wallet / 刷機環境）(主要針對POCO F3)
 
 > **Project Brief:** 本專案旨在解決歐版系統（xiaomi.eu）因缺乏原生系統級權限，導致小米錢包（Mi Wallet）在寫入門禁卡與修改卡號時出現 `WRITE_SECURE_SETTINGS` 權限缺失及閃退的問題。透過解鎖 Bootloader、部署最佳化 Root 環境與權限注入模組，達成 100% 穩定模擬門禁卡之目標。
 
